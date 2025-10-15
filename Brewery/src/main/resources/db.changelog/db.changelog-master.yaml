@@ -1,0 +1,42 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-beer-table
+      author: andrea
+      preConditions:
+        onFail: MARK_RAN
+        not:
+          tableExists:
+            tableName: beer
+
+      changes:
+        - createTable:
+            tableName: beer
+            remarks: Tabla que almacena las cervezas disponibles
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT AUTO_INCREMENT
+                  remarks: Identificador único de la cerveza
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+
+              - column:
+                  name: name
+                  type: VARCHAR(50)
+                  remarks: Nombre de la cerveza
+                  constraints:
+                    nullable: false
+                    unique: true
+
+              - column:
+                  name: unit_price
+                  type: DECIMAL(10,2)
+                  remarks: Precio por unidad
+                  constraints:
+                    nullable: false
+
+                
+
+
+

@@ -1,0 +1,79 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Logs ###
+*.log
+logs/
+
+### System files ###
+.DS_Store
+Thumbs.db
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+
+### Temporary ###
+tmp/
+temp/
+
+### Maven ###
+.mvn/
+.mvn/wrapper/maven-wrapper.properties
+mvnw.cmd
+mvnw
+
+### Database / MySQL ###
+mysql_data/
+*.sock
+*.pid
+*.cnf
+*.ibd
+*.frm
+*.myd
+*.myi
+*.err
+
+### OS specific ###
+# Windows
+ehthumbs.db
+Desktop.ini
+# macOS
+._*
+.Spotlight-V100
+.Trashes
+
